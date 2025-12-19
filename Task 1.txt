@@ -1,0 +1,28 @@
+#Import Required Libraries
+import matplotlib.pyplot as plt
+import numpy as np
+
+# Histogram Example (Age Data)
+
+# Create random age data using numpy
+age_data = np.random.randint(10, 80, size=150)
+
+plt.figure()
+plt.hist(age_data, bins=9, color='teal', edgecolor='black')
+plt.xlabel("Age Group")
+plt.ylabel("Number of People")
+plt.title("Population Age Distribution")
+plt.show()
+
+# Bar Chart Example (Gender Data)
+
+# Gender categories and values
+categories = ["Male", "Female", "Non-Binary"]
+population = [70, 65, 15]
+
+plt.figure()
+plt.bar(categories, population, color=['purple', 'orange', 'green'])
+plt.xlabel("Gender Category")
+plt.ylabel("Population Count")
+plt.title("Gender-wise Population Distribution")
+plt.show()
